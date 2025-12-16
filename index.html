@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+<script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+<title>School Website</title>
+
+<style>
+body {
+    padding-top: 80px;
+    font-family: "Courier New", Courier, monospace;
+    background: linear-gradient(135deg, #eef2f7, #f6f1f3);
+    color: #2c2c2c;
+    text-align: center;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #031f53, #03225f);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.navbar-brand img {
+    height: 45px;
+}
+
+.navbar-nav .nav-link {
+    color: #e6e6e6;
+    font-size: 15px;
+}
+
+#container1 {
+    max-width: 1500px;
+    margin: 60px auto;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 22px;
+    padding: 40px;
+    box-shadow: 0 18px 40px rgba(25, 45, 90, 0.2);
+    border: 1px solid rgba(128, 128, 128, 0.3);
+}
+
+#container2 {
+    max-width: 1300px;
+    margin: 60px auto;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 22px;
+    padding: 40px;
+    box-shadow: 0 18px 40px rgba(25, 45, 90, 0.2);
+    border: 1px solid rgba(128, 128, 128, 0.3);
+}
+
+h1, h3 {
+    color: #1f3c88;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+</style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top">
+		<div class="container-fluid">
+			<a class="navbar-brand" href="index.html">
+				<img src="https://i.pinimg.com/736x/03/8c/94/038c94f5045dc32ff89fb1eb78889499.jpg" alt="OBMC Logo">
+			</a>
+
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+
+			<div class="collapse navbar-collapse" id="navbarContent">
+				<ul class="navbar-nav me-auto mb-2 mb-md-0">
+					<li class="nav-item">
+						<a class="nav-link" href="index.html">Home: About Our School</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="page1.html">Grade Calculator</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="page2.html">Clubs</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+
+<div id="container1">
+    <h1>Welcome To OBMC</h1>
+    <h5 style="color: #1f3c88;">Since 2025</h5>
+</div>
+
+<div id="container2">
+    <h3>About our School</h3>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <p>Our school is dedicated to fostering a nurturing and inclusive learning environment where every student can thrive academically, socially, and personally. We offer a balanced curriculum that combines strong academics with extracurricular opportunities, encouraging creativity, critical thinking, and leadership. Our experienced faculty are committed to guiding students on their educational journey, while state-of-the-art facilities and a supportive community ensure that every learner has the tools to reach their full potential.</p>
+            </div>
+            <div class="col-md-6">
+                <img src="https://i.pinimg.com/1200x/4d/4b/b9/4d4bb9974ce2405471063a712d2b0ec9.jpg" style="width: 600px; height: 400px;">
+            </div>
+        </div>
+    </div>   
+</div>
+
+<script type="py" src="main.py"></script>
+</body>
+</html>
